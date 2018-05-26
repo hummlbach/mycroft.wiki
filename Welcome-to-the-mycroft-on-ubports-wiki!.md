@@ -1,5 +1,3 @@
-# Welcome to the mycroft on ubports wiki!
-
 ## Bringing to life and test each component
 
 ### Getting the sources

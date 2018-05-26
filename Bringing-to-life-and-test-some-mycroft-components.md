@@ -1,5 +1,3 @@
-## Bringing to life and test each component
-
 ### Getting the sources
 ```
 mkdir ~/mycroft

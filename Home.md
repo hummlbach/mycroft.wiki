@@ -1,8 +1,8 @@
-### Welcome to the mycroft on ubports wiki!
+# Welcome to the mycroft on ubports wiki!
 
 ## Bringing to life and test each component
 
-# Getting the sources
+### Getting the sources
 ```
 mkdir ~/mycroft
 cd mycroft
@@ -13,10 +13,10 @@ git clone https://github.com/MycroftAI/mycroft-core
 git clone https://github.com/cmusphinx/sphinxbase
 ```
 
-# Abusing ubuntu-sdk-16.04 clickable docker container
+### Abusing ubuntu-sdk-16.04 clickable docker container
 `docker run -v ~/mycroft:/root/mycroft -it clickable/ubuntu-sdk:16.04-armhf bash`
 
-# Building mimic
+### Building mimic
 ```
 apt-get install libtool
 ./dependencies.sh --prefix="/usr/arm-linux-gnueabihf/" --host=arm-linux-gnueabihf
@@ -27,7 +27,7 @@ make
 make install
 ```
 
-# Building pocketsphinx
+### Building pocketsphinx
 ```
 apt-get install libpython-dev:armhf
 apt-get install swig2.0
@@ -43,14 +43,14 @@ cd pocketsphinx
 make
 make install
 ```
-# Bringing stuff to the phone
+### Bringing stuff to the phone
 `scp -r ~/mycroft/arm-linux-gnueabihf phablet@phablet:~`
 
-# Testing mimic
+### Testing mimic
 
-# Testing pocketsphinx
+### Testing pocketsphinx
 
-# Installing and testing adapt (on the phone)
+### Installing and testing adapt (on the phone)
 ```
 ssh phablet@phablet
 sudo mount -o remount,rw /

@@ -66,4 +66,5 @@ virtualenv adapt_test
 pip install -e git+https://github.com/mycroftai/adapt#egg=adapt-parser
 wget https://raw.githubusercontent.com/MycroftAI/adapt/master/examples/multi_intent_parser.py
 python multi_intent_parser.py  "what's the weather like in tokyo"
+python multi_intent_parser.py "play some music by the clash"
 ```

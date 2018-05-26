@@ -1,4 +1,6 @@
-Welcome to the mycroft on ubports wiki!
+### Welcome to the mycroft on ubports wiki!
+
+## Bringing to life and test each component
 
 # Getting the sources
 ```
@@ -8,6 +10,7 @@ git clone https://github.com/cmusphinx/pocketsphinx
 git clone https://github.com/MycroftAI/adapt
 git clone https://github.com/MycroftAI/mimic
 git clone https://github.com/MycroftAI/mycroft-core
+git clone https://github.com/cmusphinx/sphinxbase
 ```
 
 # Abusing ubuntu-sdk-16.04 clickable docker container
@@ -21,6 +24,7 @@ export PULSEAUDIO_LIBS="-L/usr/lib/arm-linux-gnueabihf -lpulse -lpulse-simple"
 export PKG_CONFIG_PATH=/usr/arm-linux-gnueabihf/lib/pkgconfig/
 ./configure --with-audio=pulseaudio --host=arm-linux-gnueabihf --prefix=~/mycroft/arm-linux-gnueabihf
 make
+make install
 ```
 
 # Building pocketsphinx
@@ -29,10 +33,32 @@ apt-get install libpython-dev:armhf
 apt-get install swig2.0
 apt-get install bison
 export PKG_CONFIG_PATH=/usr/lib/arm-linux-gnueabihf/pkgconfig/
-cd ../sphinxbase
+cd sphinxbase
 ./configure --host=arm-linux-gnueabihf --prefix=~/mycroft/arm-linux-gnueabihf
 make
-cd ../pocketsphinx
+make install
+cd ..
+cd pocketsphinx
 ./autogen.sh --host=arm-linux-gnueabihf --prefix=~/mycroft/arm-linux-gnueabihf
 make
+make install
+```
+# Bringing stuff to the phone
+`scp -r ~/mycroft/arm-linux-gnueabihf phablet@phablet:~`
+
+# Testing mimic
+
+# Testing pocketsphinx
+
+# Installing and testing adapt (on the phone)
+```
+ssh phablet@phablet
+sudo mount -o remount,rw /
+sudo apt-get update
+sudo apt-get install python3-pip virtualenv git
+virtualenv adapt_test
+. adapt_test/bin/activate
+pip install -e git+https://github.com/mycroftai/adapt#egg=adapt-parser
+wget https://raw.githubusercontent.com/MycroftAI/adapt/master/examples/multi_intent_parser.py
+python multi_intent_parser.py  "what's the weather like in tokyo"
 ```

@@ -47,8 +47,13 @@ make install
 `scp -r ~/mycroft/arm-linux-gnueabihf phablet@phablet:~`
 
 ### Testing mimic
+`~/arm-linux-gnueabihf/bin/mimic -voice slt  "hello, my name is yumi. what do you want me to do, master?"`
 
 ### Testing pocketsphinx
+```
+export LD_LIBRARY_PATH=~/arm-linux-gnueabihf/lib
+~/arm-linux-gnueabihf/bin/pocketsphinx_continuous -inmic yes -hmm ~/arm-linux-gnueabihf/share/pocketsphinx/model/en-us/en-us -lm ~/arm-linux-gnueabihf/share/pocketsphinx/model/en-us/en-us.lm.bin -dict ~/arm-linux-gnueabihf/share/pocketsphinx/model/en-us/cmudict-en-us.dict
+```
 
 ### Installing and testing adapt (on the phone)
 ```

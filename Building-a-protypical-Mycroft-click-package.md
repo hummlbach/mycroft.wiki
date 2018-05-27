@@ -42,6 +42,7 @@ mkdir -p ~/mycroft/utmycroft/dist/mycroft-dependencies
 cd ~/mycroft/utmycroft/
 adb pull /home/phablet/mycroft-core dist/mycroft-core
 cd dist/mycroft-core
+chmod a+x *.sh scripts/*
 patch -p1 < ../../patches/mycroft_core_changes.patch
 cd ~/mycroft/utmycroft/
 cp -r ~/mycroft/arm-linux-gnueabihf/* dist/mycroft-dependencies/

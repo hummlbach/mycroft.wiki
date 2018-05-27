@@ -30,6 +30,7 @@ adb push mycroft-core /home/phablet/mycroft-core
 adb shell
 sudo mount -o remount,rw /
 cd mycroft-core
+sudo apt-get update
 ./dev_setup.sh -sm
 exit
 ```

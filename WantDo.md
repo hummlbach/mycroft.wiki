@@ -5,3 +5,5 @@
 - build prototypical click package
 - interfacing with apps
 - draw architectural diagrams
+- make voice configurable?
+- make wake word configurable?

@@ -44,7 +44,7 @@ adb pull /home/phablet/mycroft-core dist/mycroft-core
 cd dist/mycroft-core
 patch -p1 < ../../patches/mycroft_core_changes.patch
 cd ~/mycroft/utmycroft/
-cp -r ~/mycroft/arm-linux-gnueabihf/* dist/mycroft-dependencies/
+cp -r ~/mycroft/arm-linux-gnueabihf dist/mycroft-dependencies/
 clickable -k 16.04
 ```
 

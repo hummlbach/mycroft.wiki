@@ -4,6 +4,7 @@
 - settings dialog/gui *
 - interfacing with apps *
 - draw architectural diagrams
+- volume control!
 - make voice configurable?
 - make wake word configurable?
 - use led to indicate mycroft is about to answer?

@@ -1,4 +1,4 @@
-- replacing wake word by gesture or button press
+- default: button press for wake up; wake word detection as opt in
 - running without mycroft home
 - let user choose stt service used
 - settings dialog

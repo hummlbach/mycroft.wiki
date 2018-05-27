@@ -5,7 +5,6 @@ cd mycroft
 git clone https://github.com/cmusphinx/pocketsphinx
 git clone https://github.com/MycroftAI/adapt
 git clone https://github.com/MycroftAI/mimic
-git clone https://github.com/MycroftAI/mycroft-core
 git clone https://github.com/cmusphinx/sphinxbase
 ```
 

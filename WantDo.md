@@ -1,5 +1,5 @@
 - default: button press for wake up; wake word detection as opt in
-- running without mycroft home
+- running without mycroft home?!
 - let user choose stt service used
 - settings dialog/gui *
 - interfacing with apps *

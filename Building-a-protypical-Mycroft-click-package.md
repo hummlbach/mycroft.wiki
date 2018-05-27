@@ -38,6 +38,7 @@ exit
 ### Building the click
 ```
 mkdir -p ~/mycroft/utmycroft/dist/mycroft-core
+mkdir -p ~/mycroft/utmycroft/dist/mycroft-dependencies
 cd ~/mycroft/utmycroft/
 adb pull /home/phablet/mycroft-core dist/mycroft-core
 cd dist/mycroft-core

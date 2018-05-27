@@ -1,1 +1,5 @@
 Welcome to the Mycroft on Ubuntu Touch wiki!
+
+The [bringing to life article](https://github.com/hummlbach/mycroft/wiki/Bringing-to-life-and-test-some-mycroft-components) just documents our experiments.
+
+Probably more interesting is the 

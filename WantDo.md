@@ -1,9 +1,8 @@
 - default: button press for wake up; wake word detection as opt in
 - running without mycroft home
 - let user choose stt service used
-- settings dialog
-- build prototypical click package
-- interfacing with apps
+- settings dialog/gui *
+- interfacing with apps *
 - draw architectural diagrams
 - make voice configurable?
 - make wake word configurable?

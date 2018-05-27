@@ -1,10 +1,14 @@
 ### Building
 Due to our lack of knowledge and time we've built it on a phone with root partition mounted rw:
 
-- git clone --depth=1 https://github.com/hummlbach/mycroft mycroft-core
-- cd mycroft-core
-- sudo mount -o remount,rw /
-- ./dev_setup.sh
+```
+git clone --depth=1 https://github.com/MycroftAI/mycroft-core
+cd mycroft-core
+wget https://github.com/hummlbach/mycroft/mycroft-core-changes.patch
+patch -p0 < mycroft-core-changes.patch
+sudo mount -o remount,rw /
+./dev_setup.sh -sm
+```
 
 ### Running
 

@@ -8,3 +8,4 @@
 - make wake word configurable?
 - use led to indicate mycroft is about to answer?
 
+(*) in progress :-)

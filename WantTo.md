@@ -4,4 +4,4 @@
 - settings dialog
 - build prototypical click package
 - interfacing with apps
-
+- draw architectural diagrams

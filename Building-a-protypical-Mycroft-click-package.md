@@ -25,7 +25,7 @@ exit
 Due to our lack of knowledge and time we've built mycroft-core on a phone with root partition mounted rw:
 
 ```
-adb shell mkdir /home/phablet/.local/share/mycroft.hummlbach/mycroft-core 
+adb shell mkdir -p /home/phablet/.local/share/mycroft.hummlbach/mycroft-core 
 adb push mycroft-core /home/phablet/.local/share/mycroft.hummlbach/mycroft-core 
 adb shell
 sudo mount -o remount,rw /

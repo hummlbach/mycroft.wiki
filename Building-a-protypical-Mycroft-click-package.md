@@ -1,7 +1,7 @@
 ### Getting the sources
 ```
 mkdir ~/mycroft
-cd mycroft
+cd ~/mycroft
 git clone https://github.com/MycroftAI/mimic
 git clone --depth=1 https://github.com/MycroftAI/mycroft-core
 git clone https://github.com/hummlbach/mycroft utmycroft

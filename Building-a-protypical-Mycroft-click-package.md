@@ -46,7 +46,7 @@ chmod a+x *.sh scripts/*
 patch -p1 < ../../patches/mycroft_core_changes.patch
 cd ~/mycroft/utmycroft/
 cp -r ~/mycroft/arm-linux-gnueabihf/* dist/mycroft-dependencies/
-clickable -k 16.04
+clickable
 ```
 
 Hoooray!

@@ -38,7 +38,7 @@ exit
 
 ### Building the click
 ```
-mkdir -p ~/mycroft/utmycroft/dist/mycroft-core
+#mkdir -p ~/mycroft/utmycroft/dist/mycroft-core
 mkdir -p ~/mycroft/utmycroft/dist/mycroft-dependencies
 cd ~/mycroft/utmycroft/
 git checkout this_is_dirty_evil_dont_try_this_at_home_dont_ask_dont_look_into_it_please

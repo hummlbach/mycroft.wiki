@@ -26,7 +26,8 @@ Due to our lack of knowledge and time we've built mycroft-core on a phone with r
 
 ```
 adb shell mkdir -p /home/phablet/.local/share/mycroft.hummlbach/mycroft-core 
-adb push mycroft-core /home/phablet/.local/share/mycroft.hummlbach/mycroft-core 
+#adb push mycroft-core /home/phablet/.local/share/mycroft.hummlbach/mycroft-core 
+scp -r mycroft-core/* phablet@<ip-of-your-device>:/.local/share/mycroft.hummlbach/mycroft-core/
 adb shell
 sudo mount -o remount,rw /
 cd .local/share/mycroft.hummlbach/mycroft-core 
@@ -40,7 +41,9 @@ exit
 mkdir -p ~/mycroft/utmycroft/dist/mycroft-core
 mkdir -p ~/mycroft/utmycroft/dist/mycroft-dependencies
 cd ~/mycroft/utmycroft/
-adb pull /home/phablet/.local/share/mycroft.hummlbach/mycroft-core dist/mycroft-core
+git checkout this_is_dirty_evil_dont_try_this_at_home_dont_ask_dont_look_into_it_please
+#adb pull /home/phablet/.local/share/mycroft.hummlbach/mycroft-core dist/mycroft-core
+scp -r phablet@<ip-of-your-device>:~/.local/share/mycroft.hummlbach/mycroft-core dist
 cd dist/mycroft-core
 chmod a+x *.sh scripts/*
 patch -p1 < ../../patches/mycroft_core_changes.patch

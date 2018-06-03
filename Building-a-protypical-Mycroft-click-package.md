@@ -45,7 +45,7 @@ git checkout this_is_dirty_evil_dont_try_this_at_home_dont_ask_dont_look_into_it
 #adb pull /home/phablet/.local/share/mycroft.hummlbach/mycroft-core dist/mycroft-core
 scp -r phablet@<ip-of-your-device>:~/.local/share/mycroft.hummlbach/mycroft-core dist
 cd dist/mycroft-core
-chmod a+x *.sh scripts/*
+#chmod a+x *.sh scripts/*
 patch -p1 < ../../patches/mycroft_core_changes.patch
 cd ~/mycroft/utmycroft/
 cp -r ~/mycroft/arm-linux-gnueabihf/* dist/mycroft-dependencies/

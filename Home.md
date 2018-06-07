@@ -6,13 +6,17 @@ Probably more interesting is the [howto build _the_ mycroft click](https://githu
 
 ### Status of the MyCroft demo click
 
+The MyCroft demo click is known or has been reported to work on the following device-release combinations:
+
 |                | 15.04   | 16.04
 |----------------|---------|---------
 | **arale**      |         |
 | **bacon**      |         |
+| **cooler**     |         |
 | **fp2**        |         | reboots
 | **frieza**     |         |
 | **hammerhead** | reboots |
 | **krillin**    |         | working
 | **mako**       |         |
 | **turbo**      | working |
+| **vegetahd**   |         |

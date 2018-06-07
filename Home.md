@@ -6,6 +6,13 @@ Probably more interesting is the [howto build _the_ mycroft click](https://githu
 
 ### Status of the MyCroft demo click
 
-|           | 1234
-|-----------|------
-| **table** | world
+|                | 15.04   | 16.04
+|----------------|---------|---------
+| **arale**      |         |
+| **bacon**      |         |
+| **fp2**        |         | reboots
+| **frieza**     |         |
+| **hammerhead** | reboots |
+| **krillin**    |         | working
+| **mako**       |         |
+| **turbo**      | working |

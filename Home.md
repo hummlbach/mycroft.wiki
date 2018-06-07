@@ -6,6 +6,6 @@ Probably more interesting is the [howto build _the_ mycroft click](https://githu
 
 ### Status of the MyCroft demo click
 
-| test    | 1234
-|---------|------
-| _table_ | world
+|           | 1234
+|-----------|------
+| **table** | world

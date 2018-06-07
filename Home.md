@@ -15,4 +15,4 @@ Probably more interesting is the [howto build _the_ mycroft click](https://githu
 | **hammerhead** | reboots |
 | **krillin**    |         | working
 | **mako**       |         |
-| **turbo**      | usable  |
+| **turbo**      | working |

@@ -12,7 +12,7 @@ The MyCroft demo click is known or has been reported to work/fail on the followi
 | **bacon**      |         |
 | **cooler**     |         |
 | **fp2**        |         | reboots
-| **frieza**     |         |
+| **frieza**     |         | working
 | **hammerhead** | reboots |
 | **krillin**    |         | working
 | **mako**       |         |

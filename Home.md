@@ -8,7 +8,7 @@ The MyCroft demo click is known or has been reported to work/fail on the followi
 
 |                | 15.04   | 16.04
 |----------------|---------|---------
-| **arale**      |         |
+| **arale**      |         | working
 | **bacon**      |         |
 | **cooler**     |         |
 | **fp2**        |         | reboots

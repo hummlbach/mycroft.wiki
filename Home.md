@@ -6,15 +6,15 @@ The [bringing to life article](https://github.com/hummlbach/mycroft/wiki/Bringin
 
 The MyCroft demo click is known or has been reported to work/fail on the following device-release combinations:
 
-|                | 15.04   | 16.04
-|----------------|---------|---------
-| **arale**      |         | working
-| **bacon**      |         | reboots
-| **cooler**     |         |
-| **fp2**        |         | reboots
-| **frieza**     |         | working
-| **hammerhead** | reboots |
-| **krillin**    |         | working
-| **mako**       |         |
-| **turbo**      | working |
-| **vegetahd**   |         |
+|                          | 15.04   | 16.04
+|--------------------------|---------|---------
+| **arale** (Meizu MX 4)   |         | working
+| **bacon** (OnePlus One)  |         | reboots
+| **cooler** (Bq M10 HD)   |         |
+| **fp2** (Fairphone 2)    |         | reboots
+| **frieza** (Bq M10 FHD)  |         | working
+| **hammerhead** (Nexus 5) | reboots |
+| **krillin** (Bq E4.5)    |         | working
+| **mako** (Nexus 4)       |         |
+| **turbo** (Meizu Pro 5)  | working |
+| **vegetahd** (Bq E5)     |         |

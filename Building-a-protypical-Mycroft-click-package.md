@@ -16,7 +16,7 @@ apt-get install libtool
 export PULSEAUDIO_LIBS="-L/usr/lib/arm-linux-gnueabihf -lpulse -lpulse-simple"
 export PKG_CONFIG_PATH=/usr/arm-linux-gnueabihf/lib/pkgconfig/
 ./autogen.sh
-./configure --with-audio=pulseaudio --host=arm-linux-gnueabihf --prefix=~/mycroft/arm-linux-gnueabihf
+./configure --with-audio=pulseaudio --host=arm-linux-gnueabihf --prefix=$HOME/mycroft/arm-linux-gnueabihf
 make
 make install
 exit

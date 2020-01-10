@@ -17,4 +17,4 @@ The MyCroft demo click is known or has been reported to work/fail on the followi
 | **krillin** (Bq E4.5)    |         | working
 | **mako** (Nexus 4)       |         |
 | **turbo** (Meizu Pro 5)  | working |
-| **vegetahd** (Bq E5)     |         |
+| **vegetahd** (Bq E5)     |         | working

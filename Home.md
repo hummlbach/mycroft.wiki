@@ -15,6 +15,6 @@ The MyCroft demo click is known or has been reported to work/fail on the followi
 | **frieza** (Bq M10 FHD)  |         | working
 | **hammerhead** (Nexus 5) | reboots |
 | **krillin** (Bq E4.5)    |         | working
-| **mako** (Nexus 4)       |         |
+| **mako** (Nexus 4)       | working | n/a mic is broken in 16.04
 | **turbo** (Meizu Pro 5)  | working | needs audio playing on startup
 | **vegetahd** (Bq E5)     |         | working

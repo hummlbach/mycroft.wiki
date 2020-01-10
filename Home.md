@@ -16,5 +16,5 @@ The MyCroft demo click is known or has been reported to work/fail on the followi
 | **hammerhead** (Nexus 5) | reboots |
 | **krillin** (Bq E4.5)    |         | working
 | **mako** (Nexus 4)       |         |
-| **turbo** (Meizu Pro 5)  | working |
+| **turbo** (Meizu Pro 5)  | working | needs audio playing on startup
 | **vegetahd** (Bq E5)     |         | working
